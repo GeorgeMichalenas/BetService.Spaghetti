@@ -1,0 +1,14 @@
+@host = http://localhost:5000
+
+### Place a bet
+POST {{host}}/bets
+Content-Type: application/json
+
+{
+  "amount": 10.00,
+  "currency": "EUR",
+  "freeAmount": 5.00
+}
+
+### Get a bet — replace {id} with the id returned from the POST above
+GET {{host}}/bets/00000000-0000-0000-0000-000000000000
